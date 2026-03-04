@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #111;
+    color: white;
+}
+
+.detailsContainer {
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+.detailsBox {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+#carImage {
+    width: 500px;
+}
+
+.specs ul {
+    list-style: none;
+    padding: 0;
+}
+
+.specs li {
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px 20px;
+    background: #00ffcc;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}

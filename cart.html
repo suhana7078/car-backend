@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BMW Cart</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+
+<div class="cartContainer">
+
+    <h1>Your Selected BMW</h1>
+
+    <div class="carDetails">
+        <img id="carImage" src="" alt="Selected BMW">
+        <div class="carInfo">
+            <h2 id="carName"></h2>
+            <h3 id="carPrice"></h3>
+        </div>
+    </div>
+
+    <hr>
+
+    <h2>Payment Details</h2>
+
+    <form id="paymentForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Phone" required>
+
+        <select required>
+            <option value="">Payment Method</option>
+            <option>Credit Card</option>
+            <option>UPI</option>
+        </select>
+
+        <button type="submit">Confirm Purchase</button>
+    </form>
+
+    <button class="backBtn" onclick="goBack()">Back to Collection</button>
+
+</div>
+
+<script src="cart.js"></script>
+</body>
+</html>
